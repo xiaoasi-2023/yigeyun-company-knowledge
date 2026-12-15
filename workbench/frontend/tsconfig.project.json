@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {"lib": ["ES2023", "DOM", "DOM.Iterable"]},
+  "include": ["env.d.ts", "src/project-studio/**/*.vue", "src/project-studio/**/*.ts", "src/views/project/**/*.vue"],
+  "exclude": ["node_modules", "src/**/__tests__/**"]
+}

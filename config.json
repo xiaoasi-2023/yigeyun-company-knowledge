@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "project_id": "yigeyun-company",
+  "workspace": "..",
+  "backend": "yigeyun-company-knowledge",
+  "knowledge": "yigeyun-company-knowledge/knowledge-base",
+  "source_mode": "readonly_foundation",
+  "requirements": "yigeyun-company-knowledge/inputs",
+  "source_catalog": "yigeyun-company-knowledge/inputs/online-sources.json",
+  "max_file_bytes": 4000000,
+  "chunk_lines": 70,
+  "chunk_overlap": 10,
+  "default_context_chars": 16000
+}

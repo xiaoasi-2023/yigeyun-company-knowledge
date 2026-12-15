@@ -1,0 +1,7 @@
+fastapi==0.121.2
+uvicorn==0.38.0
+pypdf==6.4.0
+pypdfium2==5.1.0
+Pillow>=11.3,<13
+openpyxl==3.1.5
+rapidocr-onnxruntime==1.4.4
